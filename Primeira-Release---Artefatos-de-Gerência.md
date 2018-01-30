@@ -1,0 +1,18 @@
+## Listagem dos Artefatos previstos para a Primeira Release
+
+* [Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo8/wiki/Cronograma)
+* [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo8/wiki/Termo-de-Abertura-do-Projeto)
+* [Estrutura Analítica do Projeto (EAP)](https://github.com/fga-gpp-mds/2017.2-Grupo8/wiki/Estrutura-Anal%C3%ADtica-do-Projeto-(EAP))
+* [Extração de Métricas]()
+* [Matriz de Rastreabilidade dos Requisitos]()
+* [Plano de Gerenciamento de Aquisições]()
+* [Plano de Gerenciamento de Comunicações]()
+* [Plano de Gerenciamento de Configuração de Software]()
+* [Plano de Gerenciamento de Custo]()
+* [Plano de Gerenciamento de Escopo]()
+* [Plano de Gerenciamento de Projeto]()
+* [Plano de Gerenciamento de Recursos Humanos]()
+* [Plano de Gerenciamento de Qualidade]()
+* [Plano de Gerenciamento de Riscos]()
+* [Plano de Gerenciamento de Tempo]()
+* [Relatório de Custos]() 
